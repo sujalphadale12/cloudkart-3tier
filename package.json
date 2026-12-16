@@ -1,0 +1,17 @@
+{
+  "name": "cloudkart-3tier",
+  "version": "2.0.0",
+  "description": "CloudKart - Highly Available 3-Tier AWS E-Commerce & Inventory Portal (Nginx + Node.js/PM2 + RDS MySQL + Private S3)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/s3-request-presigner": "^3.600.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.0"
+  }
+}
