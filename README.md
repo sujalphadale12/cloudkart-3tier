@@ -48,7 +48,7 @@ CloudKart allows users to:
                            (PutObject / Presigned URL)
 ```
 
-> **Tip:** You can also save your architecture diagram image as `architecture.webp` in your repo and embed it here with ![CloudKart Architecture](architecture.webp).
+![CloudKart Architecture](architecture.webp).
 
 ---
 
